@@ -5,9 +5,9 @@
 [![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20Vite%20%7C%20TailwindCSS-61DAFB.svg?logo=react)](https://vitejs.dev)
 [![Database](https://img.shields.io/badge/Database-SQLite%20(Audit%20Ledger)-003B57.svg?logo=sqlite)](https://sqlite.org)
 
-> 🚀 **Live Working Model URL:** [https://netevidence-ai.onrender.com/login](https://netevidence-ai.onrender.com/login)  
-> 🔑 **Pre-Seeded Evaluator Account:** `demo@netevidence.ai` &nbsp;|&nbsp; **Password:** `Password123!`  
-> 📖 **Interactive Swagger API Docs:** [https://netevidence-ai.onrender.com/docs](https://netevidence-ai.onrender.com/docs)
+>  **Live Working Model URL:** [https://netevidence-ai.onrender.com/login](https://netevidence-ai.onrender.com/login)  
+>  **Pre-Seeded Evaluator Account:** `demo@netevidence.ai` &nbsp;|&nbsp; **Password:** `Password123!`  
+>  **Interactive Swagger API Docs:** [https://netevidence-ai.onrender.com/docs](https://netevidence-ai.onrender.com/docs)
 
 > **NetEvidence AI** is an explainable cybersecurity intelligence application that determines the likely network type of an IP address (`Residential`, `Mobile`, `Enterprise / Campus`, `Hosting / Datacenter`, or `Unknown / Insufficient Evidence`) by fusing evidence from Autonomous System Registrations (ASN), BGP routing tables, Reverse DNS (PTR), and open WHOIS intelligence.
 
